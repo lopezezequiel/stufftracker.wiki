@@ -1,1 +1,1 @@
-PROHIBIDO HARDCODEAR
+[Como Documentar](https://github.com/lopezezequiel/stufftracker/wiki/Como-Documentar)
